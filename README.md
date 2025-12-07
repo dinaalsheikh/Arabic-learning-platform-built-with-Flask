@@ -1,7 +1,5 @@
 # Arabia - An Arabic Learning Platform
 
-#### Video Demo: https://youtu.be/uLLhdvu659Y
-
 #### Description:
 
 **Arabia** is a simple educational web platform built using the Flask framework in Python. It was developed as a _ - final project for CS50x. The goal of Arabia is to help users learn Arabic by listening to structured audio lectures. The platform allows users to register, log in, browse available courses, and purchase access to locked content.
