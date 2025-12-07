@@ -1,0 +1,71 @@
+.site-header {
+  background-color: #198754; /* أخضر غامق */
+}
+
+.site-header .navbar-brand,
+.site-header .nav-link {
+  color: #ffffff !important;
+}
+
+.site-header .nav-link:hover {
+  color: #c6cac7 !important;
+}
+
+
+.flex-equal > * {
+  flex: 1;
+}
+@media (min-width: 768px) {
+  .flex-md-equal > * {
+    flex: 1;
+  }
+}
+
+.footer-custom {
+  background-color: #14532d;
+  color: #ffffff;
+}
+.footer-custom a {
+  color: #ffffff;
+}
+.footer-custom a:hover {
+  color: #d4fcdc;
+}
+.container {
+  max-width: 1280px;
+}
+
+
+body {
+  background-color: #f8f9fa;
+}
+
+.card-header {
+  background-color: #a8d5ba;
+  font-weight: bold;
+}
+
+.card-title {
+  font-size: 2rem;
+}
+
+
+
+button {
+  font-weight: 600;
+}
+
+.btn-green {
+  background-color: #048645; /* مثال: أخضر مخصص */
+  color: white; /* لون النص */
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+
+.btn-green:hover {
+  background-color: #048645; /* لون أغمق شوية من الأساسي */
+}

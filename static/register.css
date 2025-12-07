@@ -1,0 +1,82 @@
+body {
+  background-color: #f8f9fa;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  padding-right: 70px;
+  padding-bottom: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* الخلفية على الجهة الشمال */
+body::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 60%; /* تغطي نصف الشاشة من اليسار */
+  height: 100%;
+  background-image: url('/static/images/log in.jpg'); /* ← غير المسار حسب الصورة */
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  box-shadow: 5px 0 10px rgba(0, 0, 0, 0.1); /* خط فاصل مع شادو */
+  background-color: rgba(0, 0, 0, 0.3); /* ← فوق الصورة */
+  justify-content: flex-end;
+
+}
+
+@media (max-width: 768px) {
+  body::before {
+    display: none; /* يخفي الخلفية */
+  }
+
+  body {
+    justify-content: center; /* يوسّط الفورم */
+    padding-right: 0;
+    padding-bottom: 0;
+  }
+}
+
+
+
+.login-form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+}
+
+.invalid-feedback {
+  display: block !important;
+  color: red;
+  font-size: 0.875em;
+}
+
+
+button {
+  font-weight: 600;
+}
+
+.btn-green {
+  background-color: #048645; /* مثال: أخضر مخصص */
+  color: white; /* لون النص */
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+
+.btn-green:hover {
+  background-color: #008944; /* لون أغمق شوية من الأساسي */
+}
+
+

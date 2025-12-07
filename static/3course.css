@@ -1,0 +1,160 @@
+.container {
+  max-width: 1200px;
+}
+
+
+
+.icon-link > .bi {
+  width: .75em;
+  height: .75em;
+}
+
+/*
+ * Custom translucent site header
+ */
+
+.site-header {
+  background-color: #198754; /* أخضر غامق */
+}
+
+.site-header .navbar-brand,
+.site-header .nav-link {
+  color: #ffffff !important;
+}
+
+.site-header .nav-link:hover {
+  color: #c6cac7 !important;
+}
+
+
+
+.flex-equal > * {
+  flex: 1;
+}
+@media (min-width: 768px) {
+  .flex-md-equal > * {
+    flex: 1;
+  }
+}
+
+.footer-custom {
+  background-color: #14532d;
+  color: #ffffff;
+}
+.footer-custom a {
+  color: #ffffff;
+}
+.footer-custom a:hover {
+  color: #d4fcdc;
+}
+
+/* General styles */
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Navigation */
+.my-nav .nav-link {
+  margin-right: 1rem;
+  color: #000;
+}
+.my-nav .nav-link.active {
+  font-weight: bold;
+}
+
+/* Featured post block */
+.featured-post {
+  padding: 11rem;
+  background-image: url("/static/images/bannar.jpg"); /* Equivalent to Bootstrap's bg-dark */
+    background-size: cover;       /* تتحجم بالكامل داخل البلوك */
+  background-repeat: no-repeat;   /* عشان ما تتكرر */
+}
+
+
+.col-md-6 .card {
+  width: 100%;
+  min-height: 250px;
+  padding: 2rem;
+  font-size: 1.25rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+.col-md-6 .card-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.col-md-6 .card-text {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+
+.btn-green {
+  background-color: #048645; /* مثال: أخضر مخصص */
+  color: white; /* لون النص */
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.2rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+
+.btn-green:hover {
+  background-color: #008944; /* لون أغمق شوية من الأساسي */
+}
+
+
+/* lectures.css */
+
+.lecture-list {
+  margin: 30px auto;
+  max-width: 700px;
+}
+
+.lecture-item {
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 16px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+}
+
+.lecture-info {
+  flex-grow: 1;
+}
+
+.lecture-title {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.lecture-duration {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.play-btn {
+  width: 40px;
+  height: 40px;
+  background-color: #048645;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-btn i {
+align-items: center;
+  color: white;
+}

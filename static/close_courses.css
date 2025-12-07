@@ -1,0 +1,123 @@
+
+.card {
+  border: none;
+  border-radius: 15px;
+  position: relative;  /* هذا مهم جدًا لتحديد مرجعية overlay */
+}
+
+
+.audio-lock-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;  /* ← أضف هذا السطر */
+  background-color: rgba(223, 223, 223, 0.4);
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+
+.audio-lock-overlay:hover {
+  background-color: rgba(0, 0, 0, 0.37);
+}
+.audio-lock-overlay i {
+  z-index: 3;
+}
+
+
+.header-bar {
+  background-color: #a8d5ba;
+  border-radius: 0 0 20px 20px;
+  padding: 30px 0;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+
+
+.site-header {
+  background-color: #198754; /* أخضر غامق */
+}
+
+.site-header .navbar-brand,
+.site-header .nav-link {
+  color: #ffffff !important;
+}
+
+.site-header .nav-link:hover {
+  color: #c6cac7 !important;
+}
+
+
+.flex-equal > * {
+  flex: 1;
+}
+@media (min-width: 768px) {
+  .flex-md-equal > * {
+    flex: 1;
+  }
+}
+
+.footer-custom {
+  background-color: #14532d;
+  color: #ffffff;
+}
+.footer-custom a {
+  color: #ffffff;
+}
+.footer-custom a:hover {
+  color: #d4fcdc;
+}
+.container {
+  max-width: 1280px;
+}
+
+
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 10px auto;
+
+}
+
+
+.card h5 {
+  color: #333;
+}
+
+audio {
+  outline: none;
+}
+
+
+.card {
+  border: none;
+  border-radius: 15px;
+}
+
+.card audio {
+  border-radius: 8px;
+}
+
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}

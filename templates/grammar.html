@@ -1,0 +1,52 @@
+{% extends 'layout.html' %}
+
+{% block title %} Letters Course {% endblock %}
+
+{% block head %}
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='3course.css') }}">
+{% endblock %}
+
+
+
+{% block content %}
+
+
+  <!-- Featured Post -->
+  <div class="container mb-4">
+    <div class="featured-post text-white rounded">
+      <div class="col-md-8">
+      </div>
+    </div>
+  </div>
+
+  <!-- Posts -->
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6 mx-auto">
+        <div class="card mb-4">
+          <div class="card-body">
+            <h5 class="card-title"> Arabic Grammar </h5>
+            <p class="card-text">Master the fundamentals of Arabic grammar in a simple and structured way.
+Learn sentence building, verb forms, and grammar rules through clear examples.
+Perfect for beginners and non-native speakers aiming to improve fluency.</p>
+            <a href="/pricing" class="btn btn-sm btn-green">enroll now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="lecture-list container">
+    <div class="lecture-item">
+      <div class="lecture-info">
+        <div class="lecture-title">leesson 1 </div>
+        <div class="lecture-duration">Duration: 01:00:29</div>
+      </div>
+      <button class="play-btn" disabled><i class="bi bi-play-fill"></i></button>
+    </div>
+
+
+{% endblock %}
